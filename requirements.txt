@@ -1,0 +1,6 @@
+# Smart Banking Queue Orchestration — runtime dependencies (no pinned versions)
+streamlit
+numpy
+pandas
+plotly
+opencv-python-headless
